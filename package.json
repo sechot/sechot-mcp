@@ -1,0 +1,59 @@
+{
+  "name": "sechot-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP stdio bridge and CLI for SecHOT — live CISA KEV, EPSS, CVE, vendor advisories, and cybersecurity intelligence.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "SecHOT",
+    "url": "https://www.sechot.net"
+  },
+  "homepage": "https://www.sechot.net/agent",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sechot/sechot-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sechot/sechot-mcp/issues"
+  },
+  "bin": {
+    "sechot-mcp": "./bin/sechot-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/bridge.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/sechot-mcp.mjs",
+    "check": "node ./bin/sechot-mcp.mjs --check",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sechot",
+    "cybersecurity",
+    "security",
+    "cve",
+    "cisa-kev",
+    "kev",
+    "epss",
+    "ghsa",
+    "vulnerability-intelligence",
+    "threat-intelligence",
+    "devsecops",
+    "claude",
+    "cursor"
+  ],
+  "dependencies": {}
+}

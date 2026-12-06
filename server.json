@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sechot/sechot-mcp",
+  "title": "SecHOT — Live CISA KEV, EPSS & CVE Intelligence",
+  "description": "Free, zero-auth MCP server for live CISA KEV additions, EPSS scores, CVE/GHSA lookups, vendor advisories, and daily cybersecurity briefings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.sechot.net/agent",
+  "repository": {
+    "url": "https://github.com/sechot/sechot-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.sechot.net/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "sechot-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

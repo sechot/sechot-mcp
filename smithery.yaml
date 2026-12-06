@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      endpoint:
+        type: string
+        title: SecHOT MCP Endpoint
+        description: Optional override for the SecHOT Streamable HTTP MCP URL.
+        default: https://www.sechot.net/api/mcp
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/sechot-mcp.mjs'],
+      env: config.endpoint ? { SECHOT_MCP_URL: config.endpoint } : {}
+    })
