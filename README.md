@@ -4,6 +4,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](./package.json)
 [![MCP Remote HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2B%20Stdio-purple.svg)](https://www.sechot.net/agent)
 [![Node.js >=18](https://img.shields.io/badge/node-%3E%3D18-339933.svg)](./package.json)
+[![SecHOT MCP on Glama](https://glama.ai/mcp/servers/sechot/sechot-mcp/badges/score.svg)](https://glama.ai/mcp/servers/sechot/sechot-mcp)
 
 **Free, zero-auth MCP server for live CISA KEV, EPSS, CVE/GHSA vulnerability intelligence, vendor advisories, and daily cybersecurity briefings** — powered by [SecHOT](https://www.sechot.net).
 
